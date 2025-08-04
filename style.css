@@ -1,0 +1,135 @@
+.Flex{
+    display: flex;
+}
+.container-1{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    justify-content: center;
+}
+.child1, .child2, .child3{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+}
+.container-2{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.child4, .child5, .child6{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+
+}
+.container-3{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    justify-content: center;
+}
+.child7, .child8, .child9{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+    align-self: flex-end;
+
+}.container-4{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.child10, .child11, .child12{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+}
+.child11{
+    align-self: flex-end;
+}
+.container-5{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: center;
+}
+.child13, .child14, .child15{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+}
+.Flex-2{
+    display: flex;
+}
+.container-6{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.child16, .child17, .child18{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+}
+.container-7{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: center;
+}
+.child19, .child20, .child21{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+    align-self: flex-end;
+}
+.container-8{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.child22, .child23, .child24{
+    border: 1px solid red;
+    height: 20px;
+    width: 50px;
+    text-align: center;
+}
+.child23{
+    align-self: flex-end;
+}
